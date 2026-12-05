@@ -8533,7 +8533,6 @@ window.NEXAS_API = window.NEXAS_API || window.NEXAS_CONFIG.apiBase;
             var lo = API().money.minDepositUsd();
             return method('mpesa', 'phone', 'M-Pesa',
                 'Instant · USD ' + F().count(lo) + ' - ' + F().count(1200)) +
-              method('card', 'card', 'Card', 'Visa and Mastercard · secured by Paystack') +
               method('usdt', 'coin', 'USDT', 'TRC-20 only · credited after one confirmation');
           }
         },
@@ -11080,7 +11079,7 @@ window.NEXAS_API = window.NEXAS_API || window.NEXAS_CONFIG.apiBase;
       targets: ['.topbar .btn-primary', '.rail [data-open="deposit"]'],
       icon: 'down',
       title: 'Deposit',
-      body: 'Fund your real account with M-Pesa, card or USDT. Deposits usually land ' +
+      body: 'Fund your real account with M-Pesa or USDT. Deposits usually land ' +
         'within two minutes.'
     },
     {
